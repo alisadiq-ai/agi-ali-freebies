@@ -20,5 +20,6 @@ Lists and links from the reels on [@agiguy.ai](https://www.instagram.com/agiguy.
 | [hidden](hidden/README.md) | 9 Claude features most people never use, with where to click | HIDDEN |
 | [boss](boss/README.md) | 10 work codes that turn Claude into your chief of staff, one free skill | BOSS |
 | [kids](kids/README.md) | 10 homework codes for helping your child learn (hints, not answers), one free skill | KIDS |
+| [apps](apps/README.md) | 9 paid editing apps (Premiere, After Effects, Descript, Opus Clip, Submagic, HeyGen, Synthesia, ElevenLabs, Vyond) and the free skill for each | APPS |
 
 More from [AGI with Ali](../README.md): free Claude skills, prompts and guides.
